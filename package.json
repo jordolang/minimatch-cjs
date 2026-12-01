@@ -9,6 +9,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "minimatch": "11.0.3"
+    "minimatch": "11.0.8"
   }
 }
